@@ -19,7 +19,7 @@ Password : 1234
 
 Web ini memiliki Fitur :
 1. Login User
-![Login](TampilanWeb/login.png)
+![Login](TampilanWeb/Login.png)
 
 2. Tambah Kontak
 ![TambahKontak](TampilanWeb/Tambah_Kontak.png)
@@ -37,7 +37,7 @@ Web ini memiliki Fitur :
 ![EditKontak](TampilanWeb/Edit_Kontak.png)
 
 7. Hapus Kontak
-![HapusKontak](TampilanWeb/Notif_Hapus_Kontak.png)
+![HapusKontak](TampilanWeb/Notif_Hapus_kontak.png)
 
 ---
 
